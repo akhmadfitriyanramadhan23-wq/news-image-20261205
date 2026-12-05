@@ -346,7 +346,7 @@ def build():
            font=font(SANS_B, 12), fill=RED, anchor="ma")
     rule(d, M, 78, X1, INK, 2)
     d.text((M, 82), "SATURDAY 5 DECEMBER 2026", font=font(SERIF, 15), fill=INK)
-    d.text((X1, 82), "35 STORIES  •  9 REGIONS  •  ALL DATED 5 DEC 2026",
+    d.text((X1, 82), "35 STORIES  •  8 REGIONS  •  ALL DATED 5 DEC 2026",
            font=font(SANS_B, 11), fill=INK, anchor="ra")
 
     # ---- red banner
@@ -443,7 +443,7 @@ def build():
     regions = [("ASIA", 10, BLUE), ("AMERICAS", 7, (46, 110, 70)),
                ("MIDDLE EAST", 5, RED), ("OCEANIA", 4, (120, 70, 30)),
                ("SPACE", 4, (16, 24, 48)), ("AFRICA", 2, GOLD),
-               ("EUROPE", 2, (110, 40, 90)), ("LATIN AM.", 1, GREY),
+               ("EUROPE", 2, (110, 40, 90)),
                ("WORLD", 1, GREY)]
     by = my + 1
     for name, count, color in regions:
